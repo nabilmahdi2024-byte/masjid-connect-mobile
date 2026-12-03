@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_canvas"
+    android:orientation="vertical">
+
+    <!-- Top App Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/emerald_900"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="14dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Kembali"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/white" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:text="Jadwal Salat &amp; Iqamah"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSync"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:text="Sinkron"
+            android:textAllCaps="false"
+            android:textColor="@color/emerald_950"
+            app:backgroundTint="@color/amber_500"
+            app:icon="@drawable/ic_sync"
+            app:iconTint="@color/emerald_950" />
+    </LinearLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <!-- Prayer Times Today Card -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.MasjidConnect.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:id="@+id/tvScheduleHeader"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Jadwal Hari Ini"
+                            android:textColor="@color/text_primary"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvPrayerSummary"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:lineSpacingExtra="6dp"
+                            android:text="Memuat jadwal salat..."
+                            android:textColor="@color/text_secondary"
+                            android:textSize="14sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Ihtiyat & Iqamah Delay Card -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.MasjidConnect.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pengaturan Jeda Iqamah &amp; Ihtiyat (Menit)"
+                            android:textColor="@color/text_primary"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <!-- Row Headers -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:text="Waktu" android:textColor="@color/text_muted" android:textSize="12sp" android:textStyle="bold" />
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Ihtiyat" android:textColor="@color/text_muted" android:textSize="12sp" android:textStyle="bold" />
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Iqamah" android:textColor="@color/text_muted" android:textSize="12sp" android:textStyle="bold" />
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.1" android:gravity="center" android:text="Buzzer" android:textColor="@color/text_muted" android:textSize="12sp" android:textStyle="bold" />
+                        </LinearLayout>
+
+                        <!-- Subuh -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:text="Subuh" android:textColor="@color/text_primary" android:textStyle="bold" />
+                            <EditText android:id="@+id/etIhtiyatFajr" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="numberSigned" android:text="0" android:textSize="13sp" />
+                            <EditText android:id="@+id/etIqamahFajr" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="number" android:text="15" android:textSize="13sp" />
+                            <Spinner android:id="@+id/spBuzzerFajr" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1.1" />
+                        </LinearLayout>
+
+                        <!-- Dzuhur -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:text="Dzuhur" android:textColor="@color/text_primary" android:textStyle="bold" />
+                            <EditText android:id="@+id/etIhtiyatDhuhr" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="numberSigned" android:text="0" android:textSize="13sp" />
+                            <EditText android:id="@+id/etIqamahDhuhr" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="number" android:text="10" android:textSize="13sp" />
+                            <Spinner android:id="@+id/spBuzzerDhuhr" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1.1" />
+                        </LinearLayout>
+
+                        <!-- Ashar -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:text="Ashar" android:textColor="@color/text_primary" android:textStyle="bold" />
+                            <EditText android:id="@+id/etIhtiyatAsr" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="numberSigned" android:text="0" android:textSize="13sp" />
+                            <EditText android:id="@+id/etIqamahAsr" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="number" android:text="10" android:textSize="13sp" />
+                            <Spinner android:id="@+id/spBuzzerAsr" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1.1" />
+                        </LinearLayout>
+
+                        <!-- Maghrib -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:text="Maghrib" android:textColor="@color/text_primary" android:textStyle="bold" />
+                            <EditText android:id="@+id/etIhtiyatMaghrib" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="numberSigned" android:text="0" android:textSize="13sp" />
+                            <EditText android:id="@+id/etIqamahMaghrib" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="number" android:text="5" android:textSize="13sp" />
+                            <Spinner android:id="@+id/spBuzzerMaghrib" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1.1" />
+                        </LinearLayout>
+
+                        <!-- Isya -->
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+                            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.2" android:text="Isya" android:textColor="@color/text_primary" android:textStyle="bold" />
+                            <EditText android:id="@+id/etIhtiyatIsha" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="numberSigned" android:text="0" android:textSize="13sp" />
+                            <EditText android:id="@+id/etIqamahIsha" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginHorizontal="4dp" android:layout_weight="1" android:background="@drawable/bg_prayer_chip" android:gravity="center" android:inputType="number" android:text="10" android:textSize="13sp" />
+                            <Spinner android:id="@+id/spBuzzerIsha" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1.1" />
+                        </LinearLayout>
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSavePrayerSettings"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="14dp"
+                            android:text="Simpan Pengaturan Jadwal"
+                            android:textAllCaps="false"
+                            app:backgroundTint="@color/emerald_900"
+                            app:cornerRadius="12dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Friday Settings Card -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.MasjidConnect.Card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:layout_marginBottom="20dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Pengaturan Khusus Salat Jumat"
+                            android:textColor="@color/text_primary"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:hint="Nama Khatib Jumat">
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etFridayKhatib"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:hint="Nama Imam Jumat">
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etFridayImam"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/switchFridayAuto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:text="Aktifkan Mode Khotbah Jumat Otomatis di TV" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSaveFridaySettings"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:text="Simpan Petugas Jumat"
+                            android:textAllCaps="false"
+                            app:backgroundTint="@color/emerald_900"
+                            app:cornerRadius="12dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

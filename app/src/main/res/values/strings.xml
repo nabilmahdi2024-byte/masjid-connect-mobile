@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Masjid Connect</string>
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_keuangan">Keuangan</string>
+    <string name="nav_agenda">Agenda</string>
+    <string name="nav_kelola">Kelola</string>
+    <string name="tagline">Sistem Manajemen Masjid Terpadu</string>
+</resources>

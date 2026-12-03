@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.MasjidConnect.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:background="@color/info_bg" android:paddingHorizontal="8dp" android:paddingVertical="3dp" android:text="Terjadwal" android:textColor="@color/info_blue" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/tvTvBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:background="@color/amber_100" android:paddingHorizontal="8dp" android:paddingVertical="3dp" android:text="Tampil di TV" android:textColor="@color/emerald_950" android:textSize="10sp" android:textStyle="bold" />
+            <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+            <ImageButton android:id="@+id/btnEdit" android:layout_width="32dp" android:layout_height="32dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Ubah" android:src="@drawable/ic_edit" app:tint="@color/emerald_800" />
+            <ImageButton android:id="@+id/btnDelete" android:layout_width="32dp" android:layout_height="32dp" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Hapus" android:src="@drawable/ic_delete" app:tint="@color/expense_red" />
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Kajian Rutin Ba'da Maghrib" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvSchedule" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="02 Des 2026 • 18:30 - 19:30" android:textColor="@color/emerald_800" android:textSize="13sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvSpeakerLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="Pemateri: Ustadz Ahmad • Ruang Utama" android:textColor="@color/text_secondary" android:textSize="12sp" />
+        <TextView android:id="@+id/tvDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:ellipsize="end" android:maxLines="2" android:text="Deskripsi kajian" android:textColor="@color/text_muted" android:textSize="12sp" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

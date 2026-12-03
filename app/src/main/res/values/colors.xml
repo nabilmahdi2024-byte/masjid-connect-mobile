@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Masjid Connect Design System (matching masjid-connect (1)) -->
+    <color name="green_primary">#0B3B2C</color>
+    <color name="green_secondary">#14532D</color>
+    <color name="green_surface">#114232</color>
+    <color name="green_header_dark">#07271D</color>
+    <color name="green_avatar_bg">#1E5242</color>
+    <color name="green_light">#E8F5EE</color>
+    <color name="green_light_border">#C3E8D5</color>
+    <color name="green_text">#059669</color>
+
+    <color name="amber_primary">#F59E0B</color>
+    <color name="amber_light">#FEF3C7</color>
+    <color name="amber_dark">#D97706</color>
+
+    <color name="red_expense">#FDECEC</color>
+    <color name="red_expense_border">#F9C8C8</color>
+    <color name="red_logout_border">#FCA5A5</color>
+    <color name="red_expense_text">#DC2626</color>
+
+    <color name="bg_warm">#F7F5F0</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="surface_card">#FAFAF9</color>
+    <color name="surface_border">#E7E5E4</color>
+    <color name="chart_grid">#F1EFEA</color>
+
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_muted">#9CA3AF</color>
+
+    <color name="tv_slate_dark">#0F172A</color>
+    <color name="tv_slate_inner">#1E293B</color>
+
+    <!-- Compatibility aliases -->
+    <color name="emerald_950">#07271D</color>
+    <color name="emerald_900">#0B3B2C</color>
+    <color name="emerald_800">#14532D</color>
+    <color name="emerald_700">#1E5242</color>
+    <color name="emerald_100">#E8F5EE</color>
+    <color name="emerald_50">#E8F5EE</color>
+    <color name="amber_500">#F59E0B</color>
+    <color name="amber_600">#D97706</color>
+    <color name="amber_100">#FEF3C7</color>
+    <color name="amber_50">#FFFBEB</color>
+    <color name="bg_canvas">#F7F5F0</color>
+    <color name="surface_variant">#F7F5F0</color>
+    <color name="border_subtle">#E7E5E4</color>
+    <color name="income_green">#059669</color>
+    <color name="income_bg">#E8F5EE</color>
+    <color name="expense_red">#DC2626</color>
+    <color name="expense_bg">#FDECEC</color>
+    <color name="info_blue">#2563EB</color>
+    <color name="info_bg">#EFF6FF</color>
+    <color name="warning_orange">#D97706</color>
+    <color name="warning_bg">#FEF3C7</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_alpha_65">#A6FFFFFF</color>
+    <color name="white_alpha_15">#26FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

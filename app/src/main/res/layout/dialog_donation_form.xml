@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Program Donasi" android:textColor="@color/text_muted" android:textSize="12sp" />
+        <Spinner android:id="@+id/spCampaign" android:layout_width="match_parent" android:layout_height="44dp" />
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:hint="Nama Donatur">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDonorName" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <CheckBox android:id="@+id/cbAnonymous" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sembunyikan nama (Hamba Allah)" />
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:hint="Nominal Donasi (Rp)">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etAmount" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Metode Pembayaran" android:textColor="@color/text_muted" android:textSize="12sp" />
+        <Spinner android:id="@+id/spMethod" android:layout_width="match_parent" android:layout_height="44dp" />
+    </LinearLayout>
+</ScrollView>
